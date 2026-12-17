@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lete Modas · Roupas e calçados, moda feminina e masculina em Barra Velha</title>
+<meta name="description" content="Lete Modas, no São Cristóvão, em Barra Velha: moda feminina, masculina, calçados e marcas como Nike, Adidas e Fila. Até 10x sem juros e crediário.">
+<meta name="theme-color" content="#35373a">
+<link rel="icon" href="data:,%20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--grafite:#35373a;--preto:#242527;--salvia:#a9c3ae;--salvia-escura:#426049;--salvia-clara:#e5ede4;--linho:#f7f5f0;--branco:#fffefa;--texto:#55565a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{background:var(--linho);color:var(--texto);font:400 17px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--grafite);line-height:1.06;font-weight:400;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.8vw,3.4rem)}
+em{font-style:italic}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.cheio{background:var(--grafite);border-color:var(--grafite);color:#fff}
+.btn.claro{background:var(--salvia);border-color:var(--salvia);color:var(--preto)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--salvia-escura);outline-offset:3px}
+.escuro a:focus-visible,.escuro button:focus-visible,footer a:focus-visible{outline-color:var(--salvia)}
+.pular{position:absolute;left:12px;top:-100px;background:#fff;padding:10px 16px;z-index:20}
+.pular:focus{top:10px}
+
+header{position:sticky;top:0;z-index:10;background:var(--grafite);color:#fff}
+header .wrap{display:flex;align-items:center;gap:26px;min-height:68px}
+.marca{display:inline-flex;flex-direction:column;text-decoration:none;line-height:1;margin-right:auto}
+.marca b{font:400 1.65rem/1 Fraunces,serif;letter-spacing:-.01em}
+.marca span{font:500 .6rem/1 Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--salvia);margin-top:5px}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none;font-weight:500;color:#e5e5e2}
+nav a:hover{color:var(--salvia)}
+header .btn{min-height:44px;padding:7px 18px}
+
+.hero{padding:clamp(36px,5vw,72px) 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(2.7rem,6vw,5rem);letter-spacing:-.015em}
+.hero h1 em{color:var(--salvia-escura)}
+.hero p.sub{font-size:1.14rem;margin:20px 0 26px;max-width:48ch}
+.status{display:inline-flex;align-items:center;gap:9px;background:var(--branco);border:1px solid rgb(53 55 58/.14);border-radius:999px;padding:7px 15px;font-size:.92rem;font-weight:500;color:var(--grafite);margin-bottom:22px}
+.status b{width:9px;height:9px;border-radius:50%;background:#8d8e90;flex:none}
+.status.aberto b{background:#2f9e4d;box-shadow:0 0 0 4px rgb(47 158 77/.2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota{font-size:.95rem;margin-top:26px}
+.estrela{color:var(--salvia-escura);letter-spacing:2px}
+.vitrine{position:relative;background:var(--grafite);border-radius:260px 260px 28px 28px;padding:12px}
+.vitrine img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 50%;border-radius:250px 250px 18px 18px;background:#d9d9d5}
+.selo{position:absolute;left:-14px;bottom:42px;background:var(--salvia);color:var(--preto);border-radius:20px;padding:14px 20px;line-height:1.2;box-shadow:0 12px 30px rgb(36 37 39/.18)}
+.selo b{display:block;font:500 2rem/1 Fraunces,serif}
+.selo span{font-size:.82rem;font-weight:600}
+
+.faixa{background:var(--salvia-clara);padding:18px 0}
+.faixa p{text-align:center;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--salvia-escura);margin-bottom:8px}
+.faixa ul{list-style:none;padding:0 20px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 34px;font:500 1.25rem/1.3 Fraunces,serif;color:var(--grafite)}
+
+section{padding:clamp(60px,8vw,108px) 0}
+.olho{display:block;font-size:.78rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--salvia-escura);margin-bottom:12px}
+.topo{max-width:640px;margin-bottom:42px}
+.topo p{margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--branco);border-radius:160px 160px 22px 22px;overflow:hidden;border:1px solid rgb(53 55 58/.09)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#e4e4de}
+.card div{padding:18px 19px 22px}
+.card h3{font-size:1.45rem;margin-bottom:6px}
+.card p{font-size:.95rem;line-height:1.5}
+
+.escuro{background:var(--preto);color:#c9cac6}
+.escuro h2{color:#fff}
+.escuro .olho{color:var(--salvia)}
+.pedido{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.pedido .topo{margin:0}
+.ficha{background:var(--branco);color:var(--texto);border-radius:28px;padding:clamp(22px,3.5vw,38px);display:grid;gap:24px}
+.ficha fieldset{border:0;padding:0;min-width:0}
+.ficha legend{font-weight:700;color:var(--grafite);margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:48px;padding:7px 17px;border-radius:999px;border:1.5px solid #858883;font-weight:500;color:var(--grafite);transition:background .2s,color .2s}
+.chips input:checked+span{background:var(--grafite);border-color:var(--grafite);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--salvia-escura);outline-offset:2px}
+.balao{background:var(--salvia-clara);color:var(--grafite);border-radius:20px 20px 4px 20px;padding:15px 18px;font-size:.97rem;line-height:1.5}
+.ficha .btn{width:100%}
+
+.loja .grade{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#e4e4de;border-radius:200px 200px 22px 22px}
+.fotos img:last-child{transform:translateY(34px)}
+.pontos{list-style:none;padding:0;margin-top:26px;display:grid}
+.pontos li{padding:15px 0;border-top:1px solid rgb(53 55 58/.14)}
+.pontos b{display:block;color:var(--grafite);font-weight:600}
+
+.falam{background:var(--branco)}
+.depo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.depo blockquote{background:var(--linho);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.depo blockquote p{font:400 1.25rem/1.4 Fraunces,serif;color:var(--grafite);flex:1}
+.depo cite{font-style:normal;font-size:.88rem}
+
+.visita .grade{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,56px);align-items:stretch}
+.info dl{margin:28px 0;display:grid;gap:20px}
+.info dt{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--salvia-escura);font-weight:700}
+.info dd{font-size:1.1rem;color:var(--grafite);font-weight:500}
+.info small{display:block;color:var(--texto);font-size:.92rem;font-weight:400}
+.mapa{border:0;width:100%;min-height:420px;height:100%;border-radius:26px;background:#e4e4de}
+
+footer{background:var(--grafite);color:#d8d9d5;padding:44px 0 34px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px;justify-items:center;text-align:center}
+footer .marca{margin:0;color:#fff;align-items:center}
+.previa{color:#b9bab6;font-size:.83rem;margin-top:6px;max-width:66ch}
+
+@media (max-width:1040px){nav{display:none}.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){
+  .hero .wrap,.pedido,.loja .grade,.depo,.visita .grade{grid-template-columns:1fr}
+  .vitrine{max-width:520px;width:100%;margin-inline:auto}
+  .selo{left:-6px;bottom:28px;padding:11px 15px}
+  .selo b{font-size:1.6rem}
+  .fotos{margin-bottom:34px}
+  .faixa ul{gap:4px 20px;font-size:1.05rem}
+  .mapa{min-height:320px}
+}
+@media (max-width:560px){
+  .cards,.depo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px}
+  .card,.depo blockquote{flex:0 0 78%;scroll-snap-align:start}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.chips span{transition:none}}
+</style>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="escuro-topo">
+  <div class="wrap">
+    <a class="marca" href="#"><b>Lete Modas</b><span>Roupas e calçados</span></a>
+    <nav aria-label="Seções">
+      <a href="#colecoes">O que tem</a>
+      <a href="#pedir">Peça pelo WhatsApp</a>
+      <a href="#loja">A loja</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visita">Como chegar</a>
+    </nav>
+    <a class="btn claro" target="_blank" rel="noopener" href="https://wa.me/554734560661?text=Oi!%20Vi%20o%20site%20da%20Lete%20Modas%20e%20queria%20uma%20ajuda.">WhatsApp</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <div class="status" id="status"><b></b><span>Segunda a sábado, em Barra Velha</span></div>
+        <h1>Do look ao tênis, <em>você sai pronto</em></h1>
+        <p class="sub">Moda feminina, moda masculina, calçados e perfumaria no mesmo lugar, no São Cristóvão. Preço que cabe no bolso e atendimento de quem ajuda a escolher.</p>
+        <div class="acoes">
+          <a class="btn cheio" href="#pedir">Dizer o que procuro</a>
+          <a class="btn" href="#visita">Como chegar</a>
+        </div>
+        <p class="nota"><span class="estrela" aria-hidden="true">★★★★★</span> <strong>4,8 no Google</strong>, com 28 avaliações</p>
+      </div>
+      <div class="vitrine">
+        <img data-foto="fachada" data-w="1400" alt="Fachada cinza da Lete Modas, com o nome da loja em letras brancas, manequins na vitrine e dois mascotes na calçada" fetchpriority="high">
+        <p class="selo"><b>10x</b><span>sem juros<br>e crediário</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <p>Marcas que você encontra aqui</p>
+    <ul><li>Nike</li><li>Adidas</li><li>Fila</li><li>Olympikus</li><li>Mormaii</li><li>Kolosh</li><li>Activitta</li><li>Qix</li></ul>
+  </div>
+
+  <section id="colecoes">
+    <div class="wrap">
+      <div class="topo">
+        <span class="olho">O que tem na loja</span>
+        <h2>Uma parada só pra família inteira se arrumar</h2>
+        <p>Do vestido de sair ao tênis do dia a dia. Chegam peças novas o tempo todo: se gostou de uma, chama pra conferir o seu tamanho.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img data-foto="manequins" data-w="700" loading="lazy" alt="Manequins com conjuntos femininos verde e vermelho, ao lado de balões pretos e prateados">
+          <div><h3>Moda feminina</h3><p>Conjuntos, vestidos, blusas, shorts e jeans.</p></div>
+        </article>
+        <article class="card">
+          <img data-foto="araras" data-w="700" loading="lazy" alt="Araras compridas com vestidos e roupas coloridas dentro da loja">
+          <div><h3>Araras cheias</h3><p>Moda feminina e masculina, do básico à peça pra ocasião especial.</p></div>
+        </article>
+        <article class="card">
+          <img data-foto="femininos" data-w="700" loading="lazy" alt="Estante com várias prateleiras de calçados femininos, decorada com balões rosa">
+          <div><h3>Calçados femininos</h3><p>Tênis, sapatilhas e modelos pra combinar com o look.</p></div>
+        </article>
+        <article class="card">
+          <img data-foto="masculinos" data-w="700" loading="lazy" alt="Estante com várias prateleiras de tênis masculinos, decorada com balões azuis">
+          <div><h3>Calçados masculinos</h3><p>Tênis pra trabalhar, treinar ou sair, de marcas conhecidas.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="escuro" id="pedir">
+    <div class="wrap pedido">
+      <div class="topo">
+        <span class="olho">Peça pelo WhatsApp</span>
+        <h2>Diz o que procura, a gente vê se tem</h2>
+        <p>Toque nas opções e a mensagem já sai pronta. A equipe responde com o que tem no seu tamanho, antes de você sair de casa.</p>
+      </div>
+      <form class="ficha" id="ficha">
+        <fieldset>
+          <legend>Pra quem é?</legend>
+          <div class="chips">
+            <label><input type="radio" name="quem" value="pra mim, feminino" checked><span>Feminino</span></label>
+            <label><input type="radio" name="quem" value="pra mim, masculino"><span>Masculino</span></label>
+            <label><input type="radio" name="quem" value="pra presente"><span>É presente</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>O que você procura?</legend>
+          <div class="chips">
+            <label><input type="radio" name="que" value="uma roupa pro dia a dia" checked><span>Dia a dia</span></label>
+            <label><input type="radio" name="que" value="um look pra sair"><span>Look pra sair</span></label>
+            <label><input type="radio" name="que" value="um tênis"><span>Tênis</span></label>
+            <label><input type="radio" name="que" value="um calçado"><span>Calçado</span></label>
+            <label><input type="radio" name="que" value="um perfume"><span>Perfume</span></label>
+          </div>
+        </fieldset>
+        <fieldset id="campo-tam">
+          <legend>Qual tamanho?</legend>
+          <div class="chips" id="tamanhos"></div>
+        </fieldset>
+        <p class="balao" id="balao" aria-live="polite"></p>
+        <a class="btn cheio" id="enviar" target="_blank" rel="noopener" href="https://wa.me/554734560661">Enviar no WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <section class="loja" id="loja">
+    <div class="wrap grade">
+      <div class="fotos">
+        <img data-foto="provadores" data-w="700" loading="lazy" alt="Provadores com espelho iluminado e cortinas, ao lado de uma parede verde de plantas">
+        <img data-foto="tenis" data-w="700" loading="lazy" alt="Par de tênis de lona rosa com sola clara">
+      </div>
+      <div>
+        <span class="olho">A loja</span>
+        <h2>Entra, prova <em>com calma</em></h2>
+        <ul class="pontos">
+          <li><b>Ambiente climatizado</b>Loja moderna, limpa e organizada, até no calor de janeiro.</li>
+          <li><b>Provadores de verdade</b>Espaço próprio pra experimentar tudo antes de decidir.</li>
+          <li><b>Parcela do seu jeito</b>Até 10x sem juros no cartão, ou no crediário da loja.</li>
+          <li><b>Entrada acessível</b>Acesso para pessoas em cadeira de rodas.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="falam" id="avaliacoes">
+    <div class="wrap">
+      <div class="topo">
+        <span class="olho">4,8 em 28 avaliações</span>
+        <h2>O que dizem no Google</h2>
+      </div>
+      <div class="depo">
+        <blockquote><span class="estrela" aria-hidden="true">★★★★★</span><p>“Tem tudo que preciso, tênis e roupas diferenciada.”</p><cite>João Antonio Vicente, no Google</cite></blockquote>
+        <blockquote><span class="estrela" aria-hidden="true">★★★★★</span><p>“Local super agradável, com roupas lindíssimas e de qualidade com aquele atendimento nota 1000.”</p><cite>Juliana Fortes, no Google</cite></blockquote>
+        <blockquote><span class="estrela" aria-hidden="true">★★★★★</span><p>“Com toda certeza a melhor loja de roupas e calçados, mts variedades, atendimento excelente.”</p><cite>Karine Martins, no Google</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <div class="wrap grade">
+      <div class="info">
+        <span class="olho">Vem pra Lete</span>
+        <h2>No São Cristóvão, em Barra Velha</h2>
+        <dl>
+          <div><dt>Endereço</dt><dd>R. Waldemar Francisco, 477<small>São Cristóvão, Barra Velha, SC, 88390-000</small></dd></div>
+          <div><dt>Segunda a sexta</dt><dd>8h30 às 12h e 13h30 às 18h30</dd></div>
+          <div><dt>Sábado</dt><dd>8h30 às 17h<small>Domingo fechado</small></dd></div>
+          <div><dt>WhatsApp e telefone</dt><dd>(47) 3456-0661</dd></div>
+          <div><dt>Instagram</dt><dd><a target="_blank" rel="noopener" href="https://www.instagram.com/letemodasbv/">@letemodasbv</a></dd></div>
+        </dl>
+        <div class="acoes">
+          <a class="btn cheio" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=-26.6457114,-48.6899219">Traçar rota</a>
+          <a class="btn" href="tel:+554734560661">Ligar</a>
+        </div>
+      </div>
+      <iframe class="mapa" loading="lazy" title="Mapa: Lete Modas" src="https://www.google.com/maps?q=-26.6457114,-48.6899219&z=17&hl=pt-BR&output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="#"><b>Lete Modas</b><span>Roupas e calçados</span></a>
+    <div>R. Waldemar Francisco, 477, São Cristóvão, Barra Velha · (47) 3456-0661</div>
+    <p class="previa">Versão prévia, criada para apresentação à Lete Modas. Fotos e avaliações do perfil público no Google Maps; marcas e parcelamento conforme o Instagram da loja. Informações a confirmar com o estabelecimento.</p>
+  </div>
+</footer>
+
+<script>
+const G='https://lh3.googleusercontent.com/gps-cs-s/ALf8eb';
+const FOTOS={
+fachada:'6wKOu-p6Ppmw4nRkHknmQJjwC7NVPpoPVKThVKe560FzVYcT8_4DZ3ZlM6vqfUeEW8JSx1dN6svVTs79dWcu93YUnDytvPW7fBS4d1DncMeUbKF9OZSfzDvrhx2C9re_6Cp0uQEw',
+manequins:'4k72WNndqtWBvXkEMR0hxnBn6vwSl9EHXx8_TmajbhXe73aXzcfEp23OrfLPNhiQ3C-uuYYKUjbgXTabh3bajcz2xRKbUsfXsj0X3xt4Sy5-lpq3jUitptLZhc_1nG7psbgQf8',
+femininos:'5VXByzJZyOEjtRgLCCycxLk5o7UID1CklX1GAPffPMb7TGSSlyRyZrGutDnaLHxBssCVKp5nMaKbsfan_jhlgpjKqB_qPRJ0mAIAYdGiFkHmzKYcy-0g_R5NINmuznUeSguBAe',
+araras:'5171MVUhLA8m94wyGpmuvDMPWNaidAZ43VVK7q1J6I-rfzInwjUBTMbcyBLTK6FjaYZGzZBIgeHYiwjJAILQN7I-3d2yDoGElO6ZOxbk8hqop0W0dxX8qaQ_0z9HaVYFhL7HA4',
+masculinos:'4XSVTUnhFhMkcdgKcATHJ-1-hGrcteXw8_lzm671YwzjAFdkGMHlPscs1mg9llRl5R4PeCt5ZJw7ITvRxlQuoVqCFfWzsv_TKQfNa4qOYBr4_RSF3T2F5TDqFRtKuc5JoxxFPY0A',
+provadores:'5UM0J9X74rpvMmcXwvCM1vKhP6EObivkcrbyDw_wTphGpnnov3xlD1kM3EO9yWOlna0RHnyFEeb4NFqxct2Qy34O3O_jUB0vj0ABasilpVs9DsTJUnJ9WoBniFzVxb14P4rXZJOg',
+tenis:'6iGEz7LCf35Riwy7Wgpkh4l7NBIIVHzXpBFSxYThuKXGbF37MwSKib96rqhUsRidHsAmmH3nMo4tsRJvLIVG6dkAqhaFtNyndOpuPsDxNm-4IsLbYCMMukOOMBqS_hLLgEtOM0'
+};
+document.querySelectorAll('img[data-foto]').forEach(i=>{i.referrerPolicy='no-referrer';i.src=G+FOTOS[i.dataset.foto]+'=w'+i.dataset.w});
+
+// mensagem pronta para o WhatsApp
+const TAM={
+  roupa:['PP','P','M','G','GG','Plus size','Não sei'],
+  calcado:['33','34','35','36','37','38','39','40','41','42','43','44','Não sei']
+};
+const ficha=document.getElementById('ficha');
+let grupo='';
+function tamanhos(){
+  const q=ficha.que.value, g=/tênis|calçado/.test(q)?'calcado':/perfume/.test(q)?'nenhum':'roupa';
+  document.getElementById('campo-tam').hidden=g=='nenhum';
+  if(g==grupo||g=='nenhum')return;
+  grupo=g;
+  document.getElementById('tamanhos').innerHTML=TAM[g].map(t=>
+    `<label><input type="radio" name="tam" value="${t}"${t=='Não sei'?' checked':''}><span>${t}</span></label>`).join('');
+}
+function mensagem(){
+  tamanhos();
+  let t=`Oi! Vi o site da Lete Modas. Estou procurando ${ficha.que.value}, ${ficha.quem.value}.`;
+  const tam=ficha.querySelector('[name=tam]:checked');
+  if(!/perfume/.test(ficha.que.value)&&tam&&tam.value!='Não sei')t+=` Tamanho ${tam.value}.`;
+  t+=' O que vocês têm?';
+  document.getElementById('balao').textContent=t;
+  document.getElementById('enviar').href='https://wa.me/554734560661?text='+encodeURIComponent(t);
+}
+ficha.addEventListener('change',mensagem);
+mensagem();
+
+// aberto agora, no horário de Brasília (minutos desde 00:00; 0 = domingo)
+const semana=[[510,720],[810,1110]];
+const HORAS={0:[],1:semana,2:semana,3:semana,4:semana,5:semana,6:[[510,1020]]};
+const h=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
+function status(){
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), m=+p.hour*60+ +p.minute;
+  const agora=HORAS[d].find(([a,f])=>m>=a&&m<f), prox=HORAS[d].find(([a])=>m<a);
+  let t;
+  if(agora)t='Aberto agora · até as '+h(agora[1]);
+  else if(prox)t='Fechado agora · abre às '+h(prox[0]);
+  else t='Fechado agora · abre '+(d==6?'segunda':'amanhã')+' às 8h30';
+  const s=document.getElementById('status');
+  s.classList.toggle('aberto',!!agora);s.querySelector('span').textContent=t;
+}
+status();setInterval(status,60000);
+</script>
+</body>
+</html>
